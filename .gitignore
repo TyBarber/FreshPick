@@ -1,0 +1,13 @@
+# Node modules
+frontend/node_modules
+backend/node_modules
+
+# Vite build folder
+frontend/dist
+
+# Logs
+*.log
+
+
+.DS_Store
+.vscode/
