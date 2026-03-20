@@ -8,6 +8,16 @@ frontend/dist
 # Logs
 *.log
 
+.env
+.env.*
+!.env.example
 
 .DS_Store
 .vscode/
+
+# Local planning / setup notes
+BUILD_STEPS.md
+backend/DATA_MODEL.md
+backend/FIRST_PASS_VERIFICATION.md
+backend/SEASONALITY_VERIFICATION.md
+backend/db/SETUP.md
